@@ -7,7 +7,7 @@ built-in **BUSCO** completeness assessment. Point it at a genome (or a whole fol
 and it returns per-genome GTF + GFF3 + CDS + protein FASTA, a prediction stats table, and
 BUSCO scores, all from a single notebook with form-field inputs.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/amiralito/OrionGeno_Colab/blob/main/OrionGeno_gene_prediction.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/amiralito/OrionGeno_colab/blob/main/OrionGeno_gene_prediction.ipynb)
 
 ## Pipeline
 
