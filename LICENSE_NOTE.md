@@ -34,9 +34,11 @@ follows the tool, not the wrapper.
 |---|---|---|
 | [OrionGeno](https://github.com/BGIResearch/OrionGeno) | Non-Commercial (Academic & Non-Commercial Use Only) | Code **and** model weights |
 | [mamba-ssm](https://github.com/state-spaces/mamba) / [causal-conv1d](https://github.com/Dao-AILab/causal-conv1d) | Apache-2.0 | Installed as prebuilt CUDA wheels |
-| [gffread](https://github.com/gpertea/gffread) | MIT | GTF → GFF3 / CDS / protein |
+| [XGBoost](https://github.com/dmlc/xgboost) / [SciPy](https://scipy.org) | Apache-2.0 / BSD-3-Clause | OrionGeno v1.1.2 embedded transcript filter dependencies |
+| [gffread](https://github.com/gpertea/gffread) | MIT | CDS / protein FASTA extraction |
 | [BUSCO](https://gitlab.com/ezlab/busco) | MIT | Completeness assessment |
-| [miniprot](https://github.com/lh3/miniprot) | MIT | BUSCO genome mode only |
+| [compleasm](https://github.com/huangnengCSU/compleasm) | Apache-2.0 | Fast completeness assessment (alternative to BUSCO) |
+| [miniprot](https://github.com/lh3/miniprot) | MIT | Genome-mode completeness (BUSCO & compleasm) |
 | [HMMER](http://hmmer.org) | BSD-3-Clause | BUSCO dependency |
 | [BBTools/BBMap](https://sourceforge.net/projects/bbmap/) | BSD-3-Clause | BUSCO genome mode only |
 | [OrthoDB](https://www.orthodb.org) lineage datasets | CC-BY-4.0 | Downloaded by BUSCO |
